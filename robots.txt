@@ -1,0 +1,67 @@
+# Isunga Cultural Community Tours - Robots.txt
+# This file tells search engine crawlers which pages they can and cannot access
+
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Disallow access to private or unnecessary asset directories
+Disallow: /assets/vendor/
+Disallow: /assets/css/
+Disallow: /assets/js/
+Disallow: /assets/img/raw/
+Disallow: /assets/img/temp/
+Disallow: /drafts/
+Disallow: /admin/
+
+# Allow access to key images and visual assets
+Allow: /assets/img/logo.png
+Allow: /assets/img/fav.png
+Allow: /assets/img/about.webp
+Allow: /assets/img/tour*.webp
+Allow: /assets/img/community*.webp
+Allow: /assets/img/cover*.webp
+Allow: /assets/img/gallery/
+Allow: /assets/img/og-cover.jpg
+
+# Sitemap location
+Sitemap: https://www.isunga-community-tours.com/sitemap.xml
+
+# Crawl-delay for respectful crawling (1 second between requests)
+Crawl-delay: 1
+
+# Specific rules for major search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 1
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 1
+
+# Block access to temporary and system files
+Disallow: /*.tmp$
+Disallow: /*.log$
+Disallow: /*.bak$
+Disallow: /*.old$
+Disallow: /*.swp$
+Disallow: /*.swo$
+
+# Block sensitive configuration files
+Disallow: /.htaccess
+Disallow: /.htpasswd
+Disallow: /web.config
+Disallow: /robots.txt.bak
+
+# Allow access to important public pages
+Allow: /index.html
+Allow: /robots.txt
+Allow: /sitemap.xml

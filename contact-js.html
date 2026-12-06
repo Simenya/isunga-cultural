@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservations - Isunga Cultural Community Tours</title>
+    <link rel="icon" href="./img/isunga.png" type="image/jpg">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,400,300,500,600,700" rel="stylesheet">
+    <link rel="stylesheet" href="css/linearicons.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/nice-select.css">
+    <link rel="stylesheet" href="css/animate.min.css">
+    <link rel="stylesheet" href="css/owl.carousel.css">
+    <link rel="stylesheet" href="css/main.css">
+    <style>
+        .reservation-hero { padding: 80px 0 30px; background: #0b0b0b; color: #fff; }
+        .reservation-hero h1 { margin: 0; font-weight: 600; }
+        .card-reserve { border: 1px solid #eaeaea; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); overflow: hidden; }
+        .card-reserve .card-header { background: #ffffff; border-bottom: 1px solid #f0f0f0; }
+        .form-control, .nice-select { border-radius: 10px; border: 1px solid #e2e8f0; }
+        .form-section-title { font-size: 0.95rem; color: #64748b; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px; }
+        .submit-btn { background: #41ff12; color: #0b0b0b; border: none; border-radius: 10px; padding: 12px 18px; font-weight: 600; }
+        .submit-btn:hover { filter: brightness(0.95); }
+        .helper { font-size: 0.85rem; color: #6b7280; }
+        .required:after { content: " *"; color: #ef4444; }
+        /* Normalize label alignment and select appearances */
+        form#reservation-form label { display: block; margin-bottom: 6px; font-weight: 600; color: #0b0b0b; }
+        .form-control { height: 48px; }
+        .nice-select { width: 100%; height: 48px; line-height: 48px; }
+        .nice-select .current { line-height: 48px; }
+        .nice-select .list { width: 100%; }
+        /* Make submit wider on desktop, full-width on mobile */
+        .submit-btn { width: 100%; padding: 14px 22px; }
+        @media (min-width: 768px) { .submit-btn { width: auto; min-width: 220px; } }
+    </style>
+    <script>
+        // Safely expose activities for the activity dropdown
+        window.__activitiesOptions = (window.__activitiesFallback && window.__activitiesFallback.activities || []).map(function(a){
+            return { id: a.id, title: a.title };
+        });
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="default-header">
+        <nav class="navbar navbar-expand-lg  navbar-light" style="background-color: rgba(4, 9, 30, 0.8);">
+            <div class="container">
+                  <a class="navbar-brand" href="index.html" style="color: #41ff12;">ISUNGA CULTURAL COMMUNITY TOURS</a>
+                  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="text-white lnr lnr-menu"></span>
+                  </button>
+
+                  <div class="collapse navbar-collapse justify-content-end align-items-center" id="navbarSupportedContent">
+                    <ul class="navbar-nav">
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="index.html#experiences">Experiences</a></li>
+                        <li><a href="index.html#community">Community</a></li>
+                        <li><a href="index.html#testimonials">Testimonials</a></li>
+                        <li><a class="active" href="contact.html" style="color: #41ff12;">Book</a></li>
+                    </ul>
+                  </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="reservation-hero">
+        <div class="container text-center">
+            <h1 style="color: #41ff12;">Make a Reservation</h1>
+            <p class="mt-2">Tell us what you would like to experience and when — we will confirm shortly.</p>
+        </div>
+    </section>
+
+    <section class="section-gap">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="card-reserve">
+                        <div class="card-header p-4">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="bi bi-calendar2-check" style="font-size:1.2rem;color:#41ff12; padding-right: 5px;"></i>
+                                <h4>  Reservation Details</h4>
+                            </div>
+                        </div>
+                        <div class="p-4 p-md-5">
+                            <form 
+                                id="reservation-form" 
+                                name="contact" 
+                                method="POST" 
+                                data-netlify="true" 
+                                netlify-honeypot="bot-field"
+                                action="/"
+                                onsubmit="sendMail(event)"
+                                >
+                                <!-- Required hidden input for Netlify form name -->
+                                <input type="hidden" name="form-name" value="contact">
+
+                                <!-- Optional subject for notification emails -->
+                                <input type="hidden" name="subject" data-remove-prefix value="Isunga Cultural Community Notification" />
+
+                                <!-- Honeypot field -->
+                                <p class="d-none">
+                                    <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+                                </p>
+
+                                <div class="row">
+                                    <div class="col-md-6 mb-4">
+                                    <label class="required">Full name</label>
+                                    <input class="form-control" type="text" name="fullName" placeholder="e.g. Jane Doe" required>
+                                    </div>
+
+                                    <div class="col-md-6 mb-4">
+                                    <label class="required">Email</label>
+                                    <input class="form-control" type="email" name="email" placeholder="name@example.com" required>
+                                    </div>
+
+                                    <div class="col-md-6 mb-4">
+                                    <label>Phone (with country code)</label>
+                                    <input class="form-control" type="tel" name="phone" placeholder="e.g. +256 700 000 000">
+                                    </div>
+
+                                    <div class="col-md-6 mb-4">
+                                    <label class="required">Country</label>
+                                    <input class="form-control" type="text" name="country" placeholder="e.g. Kenya" required>
+                                    </div>
+
+                                    <div class="col-12 mt-2 mb-3">
+                                    <div class="form-section-title">Experience</div>
+                                    </div>
+
+                                    <div class="col-md-6 mb-4">
+                                    <label class="required">Activity</label>
+                                    <select class="form-control" id="activity" name="activity" required>
+                                        <option value="">Select an activity</option>
+                                    </select>
+                                    <div class="helper mt-1">Choose from our curated experiences.</div>
+                                    </div>
+
+                                    <div class="col-md-3 mb-4">
+                                    <label class="required">Date</label>
+                                    <input class="form-control" type="date" name="date" required>
+                                    </div>
+
+                                    <div class="col-md-3 mb-4">
+                                    <label class="required">Guests</label>
+                                    <select class="form-control" name="guests" required>
+                                        <option value="">Select</option>
+                                        <option>1</option>
+                                        <option>2</option>
+                                        <option>3</option>
+                                        <option>4</option>
+                                        <option>5</option>
+                                        <option>6+</option>
+                                    </select>
+                                    </div>
+
+                                    <div class="col-12 mb-4">
+                                    <label>Additional notes</label>
+                                    <textarea class="form-control" name="notes" rows="4" placeholder="Dietary preferences, accessibility needs, preferred start time, etc."></textarea>
+                                    </div>
+
+                                    <div class="col-md-6 mb-4 d-flex flex-column">
+                                    <label class="required">Preferred Method of contact</label>
+                                    <select class="form-control" name="contactPreference" required>
+                                        <option>Email</option>
+                                        <option>Phone (call)</option>
+                                        <option>Phone (WhatsApp)</option>
+                                    </select>
+                                    </div>
+
+                                    <div class="col-md-6 mb-4 d-flex align-items-end justify-content-md-end">
+                                    <button type="submit" class="submit-btn">Submit</button>
+                                    </div>
+                                </div>
+                            </form>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-area section-gap">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5 col-md-6 col-sm-6">
+                    <div class="single-footer-widget">
+                        <h6>About Us</h6>
+                        <p>
+                            Our main goal is to always achieve a high level of visitor satisfaction. We provide memorable experiences by sharing the rich cultural heritage of the Toro and Bakiga people with the world.
+                        </p>
+                        <p class="footer-text">
+                            Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | <span style="color: #19c206;">Isunga Cultural Community Tours</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-5  col-md-6 col-sm-6">
+                    <div class="single-footer-widget">
+                        <h6>Location & Contact</h6>
+                        <p>Ready for an adventure? Contact Us to start planning your visit.</p>
+                        <p class="text-sm mb-4"><span style="color: #19c206;">Address:</span> Kibale National Park Headquarters, Isunga, Uganda.<br>
+                        <span style="color: #19c206;">Phone:</span> +256 704 282 642 <br><span style="color: #19c206;">Email:</span> isungacommunity@gmail.com</p>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 col-sm-6 social-widget">
+                    <div class="single-footer-widget">
+                        <h6>Follow Us</h6>
+                        <p>Keep posted</p>
+                        <div class="footer-social d-flex align-items-center">
+                            <a href="https://www.facebook.com/isungacommunitytours/"><i class="fa fa-facebook" style="color: #19c206;"></i></a>
+                            <a href="https://www.instagram.com/isungacommunity"><i class="fa fa-instagram" style="color: #19c206;"></i></a>
+                            <a href="https://www.tripadvisor.com/Attraction_Review-g608446-d18542503-Reviews-Isunga_Cultural_Community_Tours-Fort_Portal_Western_Region.html"><i class="fa fa-tripadvisor" style="color: #19c206;"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/vendor/jquery-2.2.4.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" crossorigin="anonymous"></script>
+    <script src="js/vendor/bootstrap.min.js"></script>
+    <script src="js/easing.min.js"></script>
+    <script src="js/jquery.ajaxchimp.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.sticky.js"></script>
+    <script src="js/jquery.nice-select.min.js"></script>
+    <script src="js/parallax.min.js"></script>
+    <script src="js/mail-script.js"></script>
+    <script src="js/isotope.pkgd.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- ======== EmailJS Integration ======== -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        // Initialize EmailJS when DOM is ready
+        document.addEventListener('DOMContentLoaded', function () {
+            // Wait a bit to ensure EmailJS library is loaded
+            function initEmailJS() {
+                if (typeof emailjs !== 'undefined') {
+                    emailjs.init({
+                        publicKey: "qf-KTdZ1bSxQzIvIJ", // replace with your EmailJS Public Key
+                    });
+                    console.log("EmailJS initialized successfully");
+                } else {
+                    // Retry after a short delay if not loaded yet
+                    setTimeout(initEmailJS, 100);
+                }
+            }
+            initEmailJS();
+        });
+
+        // Handles the reservation form submission via EmailJS
+        function sendMail(event) {
+            event.preventDefault();
+
+            var form = document.getElementById('reservation-form');
+            var submitBtn = form.querySelector('.submit-btn');
+            var originalBtnText = submitBtn ? submitBtn.textContent : '';
+
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Sending...';
+            }
+
+            emailjs.sendForm(
+                "default_service",   // replace with your EmailJS Service ID
+                "template_e3dkjdy",  // replace with your EmailJS Template ID
+                form
+            ).then(
+                function () {
+                    alert("Thank you! Your reservation request has been sent successfully.");
+                    form.reset();
+                    if (window.jQuery && jQuery.fn.niceSelect) {
+                        jQuery('select').niceSelect('update');
+                    }
+                },
+                function (error) {
+                    console.error("EmailJS error:", error);
+                    alert("Sorry, something went wrong while sending your request. Please try again.");
+                }
+            ).finally(function () {
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = originalBtnText;
+                }
+            });
+        }
+    </script>
+    <!-- ======== End EmailJS Integration ======== -->
+    <!-- Populate activities in dropdown from fallback data if available -->
+    <script>
+        (function(){
+            var select = document.getElementById('activity');
+            if(!select) return;
+            var defaultActivities = [
+                { id: 'tea-tour', title: 'Tea Plantation Tours' },
+                { id: 'cultural-dance', title: 'Toro & Bakiga Music and Dance' },
+                { id: 'crater-lakes', title: 'Crater Lakes Tour' },
+                { id: 'top-of-world', title: 'Top of the World Hike' },
+                { id: 'birding', title: 'Guided Birding Expedition' },
+                { id: 'coffee-experience', title: 'Coffee Experience' },
+                { id: 'forest-trails', title: 'Forest Trails Walk' },
+                { id: 'traditional-life', title: 'Traditional Life Immersion' },
+                { id: 'historic-caves', title: "Amabere Ga' Nyinamwiru Caves" },
+                { id: 'bigodi-swamp', title: 'Bigodi Swamp Walk' },
+                { id: 'boda-boda', title: 'Boda Adventures' },
+                { id: 'other', title: 'Other (Specify below)' }
+            ];
+            var options = (window.__activitiesOptions && window.__activitiesOptions.length) ? window.__activitiesOptions : (window.__activitiesFallback && window.__activitiesFallback.activities || []).map(function(a){return {id:a.id,title:a.title};});
+            if (!options || !options.length) { options = defaultActivities; }
+            options.forEach(function(opt){
+                var o = document.createElement('option');
+                o.value = opt.id;
+                o.textContent = opt.title;
+                select.appendChild(o);
+            });
+            // Enhance selects if nice-select exists
+            if (window.jQuery && jQuery.fn.niceSelect) {
+                jQuery('select').niceSelect();
+            }
+        })();
+    </script>
+    <!-- Reuse embedded fallback from index.html if page is opened directly -->
+    <script>
+        if (!window.__activitiesFallback) {
+            window.__activitiesFallback = { activities: [] };
+        }
+    </script>
+</body>
+</html>
+
+
