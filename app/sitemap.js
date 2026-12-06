@@ -1,5 +1,7 @@
 import { experiences, site } from "@/data/site";
 
+export const dynamic = "force-static";
+
 export default function sitemap() {
   const pages = ["", "/about", "/book"].map((path) => ({
     url: `${site.url}${path}`,
