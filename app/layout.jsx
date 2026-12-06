@@ -3,6 +3,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { site } from "@/data/site";
+import { publicAsset } from "@/lib/site-assets";
 
 export const metadata = {
   metadataBase: new URL(site.url),
@@ -28,15 +29,15 @@ export const metadata = {
     siteName: site.name,
     title: "Isunga Cultural Community Tours",
     description: site.description,
-    images: [{ url: "/images/slide-1.jpg", width: 1920, height: 960, alt: "Isunga landscape near Kibale National Park" }]
+    images: [{ url: publicAsset("/images/slide-1.jpg"), width: 1920, height: 960, alt: "Isunga landscape near Kibale National Park" }]
   },
   twitter: {
     card: "summary_large_image",
     title: site.name,
     description: site.description,
-    images: ["/images/slide-1.jpg"]
+    images: [publicAsset("/images/slide-1.jpg")]
   },
-  icons: { icon: "/images/isunga.png", apple: "/images/isunga.png" }
+  icons: { icon: publicAsset("/images/isunga.png"), apple: publicAsset("/images/isunga.png") }
 };
 
 export default function RootLayout({ children }) {

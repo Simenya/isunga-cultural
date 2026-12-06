@@ -2,6 +2,7 @@ import Link from "next/link";
 import HeroSlider from "@/components/HeroSlider";
 import ExperienceGrid from "@/components/ExperienceGrid";
 import { experiences, site, testimonials } from "@/data/site";
+import { publicAsset } from "@/lib/site-assets";
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -33,7 +34,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="purpose-banner" id="community" aria-labelledby="purpose-title">
+      <section className="purpose-banner" id="community" aria-labelledby="purpose-title" style={{ backgroundImage: `url("${publicAsset("/images/service-bg.jpg")}")` }}>
         <div className="purpose-overlay" />
         <div className="container purpose-copy">
           <h2 id="purpose-title">Tour with Purpose</h2>

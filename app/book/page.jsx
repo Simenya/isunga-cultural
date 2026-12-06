@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import ReservationForm from "@/components/ReservationForm";
 import { site } from "@/data/site";
+import { publicAsset } from "@/lib/site-assets";
 
 export const metadata = {
   title: "Book a Cultural Tour",
@@ -10,14 +11,14 @@ export const metadata = {
     title: "Book an Isunga Community Experience",
     description: "Tell us what you would like to experience in western Uganda and our local team will help plan your visit.",
     url: "/book",
-    images: ["/images/slide-3.jpg"]
+    images: [publicAsset("/images/slide-3.jpg")]
   }
 };
 
 export default function BookPage() {
   return (
     <>
-      <section className="page-hero book-hero">
+      <section className="page-hero book-hero" style={{ backgroundImage: `url("${publicAsset("/images/slide-3.jpg")}")` }}>
         <div className="container page-hero-content">
           <p className="eyebrow light">Make a reservation</p>
           <h1>Let’s plan your Isunga experience.</h1>

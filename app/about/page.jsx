@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { publicAsset } from "@/lib/site-assets";
 
 export const metadata = {
   title: "About Our Community",
@@ -9,7 +10,7 @@ export const metadata = {
     title: "About Isunga Cultural Community Tours",
     description: "A community tourism story rooted in culture, conservation and opportunity in western Uganda.",
     url: "/about",
-    images: ["/images/isunga-1.png"]
+    images: [publicAsset("/images/isunga-1.png")]
   }
 };
 
@@ -25,7 +26,7 @@ const projects = ["Education for orphans", "Safe water", "Indigenous tree planti
 export default function AboutPage() {
   return (
     <>
-      <section className="page-hero about-hero">
+      <section className="page-hero about-hero" style={{ backgroundImage: `url("${publicAsset("/images/isunga-1.png")}")` }}>
         <div className="container page-hero-content">
           <p className="eyebrow light">Our story</p>
           <h1>A community protecting its culture, landscape and future.</h1>
@@ -36,7 +37,7 @@ export default function AboutPage() {
       <section className="section story-section">
         <div className="container story-grid">
           <div className="story-image tall-image">
-            <Image src="/images/isunga-2.jpg" alt="A member of the Isunga community in western Uganda" fill sizes="(max-width: 800px) 100vw, 45vw" />
+            <Image src={publicAsset("/images/isunga-2.jpg")} alt="A member of the Isunga community in western Uganda" fill sizes="(max-width: 800px) 100vw, 45vw" />
           </div>
           <div className="story-copy">
             <p className="eyebrow">Why Isunga began</p>
