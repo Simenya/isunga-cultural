@@ -169,9 +169,12 @@ p { margin: 0 0 16px; }
 .simple-page { min-height: 75vh; display: grid; place-items: center; padding: 130px 0 80px; }
 .simple-card { max-width: 700px; text-align: center; }
 
-/* Reserved blog route */
-.empty-blog-page { min-height: 72vh; display: grid; place-items: center; padding: 145px 0 80px; background: #fff; text-align: center; }
-.empty-blog-page h1 { font-size: clamp(38px, 6vw, 60px); }
+/* Reserved news and stories route */
+.news-hero { background-position: center 42%; }
+.news-listing { min-height: 370px; padding: 85px 0 110px; }
+.news-listing .section-title { margin-bottom: 34px; }
+.news-empty-state { max-width: 760px; margin: 0 auto; padding: 48px 25px; background: #f7f7f7; border: 1px solid #ececec; border-radius: 6px; text-align: center; }
+.news-empty-state p { margin: 0; color: #777; font-size: 14px; }
 
 /* SEO experience routes remain available, while homepage cards use the modal. */
 .experience-hero { position: relative; min-height: 560px; display: flex; align-items: flex-end; padding: 130px 0 70px; color: #fff; }

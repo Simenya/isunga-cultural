@@ -10,7 +10,7 @@ export const metadata = {
     title: "About Isunga Cultural Community Tours",
     description: "A community tourism story rooted in culture, conservation and opportunity in western Uganda.",
     url: "/about",
-    images: [publicAsset("/images/isunga-1.png")]
+    images: [publicAsset("/images/slide-1.jpg")]
   }
 };
 
@@ -26,7 +26,7 @@ const projects = ["Education for orphans", "Safe water", "Indigenous tree planti
 export default function AboutPage() {
   return (
     <>
-      <section className="page-hero about-hero" style={{ backgroundImage: `url("${publicAsset("/images/isunga-1.png")}")` }}>
+      <section className="page-hero about-hero" style={{ backgroundImage: `url("${publicAsset("/images/slide-1.jpg")}")` }}>
         <div className="container page-hero-content">
           <p className="eyebrow light">Our story</p>
           <h1>A community protecting its culture, landscape and future.</h1>
