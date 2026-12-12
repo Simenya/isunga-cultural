@@ -4,7 +4,7 @@ import { publicAsset } from "@/lib/site-assets";
 export const site = {
   name: "Isunga Cultural Community Tours",
   shortName: "Isunga Tours",
-  url: "https://www.isunga-community-tours.com",
+  url: "https://isungacommunitytours.com",
   description:
     "Authentic community-led cultural tours, nature walks and local experiences beside Kibale National Park in western Uganda.",
   phone: "+256 704 282 642",
