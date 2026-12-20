@@ -9,6 +9,7 @@ export const site = {
     "Authentic community-led cultural tours, nature walks and local experiences beside Kibale National Park in western Uganda.",
   phone: "+256 704 282 642",
   phoneHref: "+256704282642",
+  whatsapp: "https://wa.me/256704282642?text=Hello%20Isunga%20Community%20Tours%2C%20I%20would%20like%20to%20plan%20a%20visit.",
   email: "isungacommunity@gmail.com",
   address: "Kibale National Park Headquarters, Isunga, Uganda",
   socials: {

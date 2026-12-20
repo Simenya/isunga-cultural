@@ -133,6 +133,9 @@ p { margin: 0 0 16px; }
 .social-links a:hover, .social-links a:focus-visible { color: var(--green); background: rgba(255,255,255,.06); border-color: var(--green-dark); }
 .social-links svg { flex: 0 0 24px; width: 24px; height: 24px; fill: currentColor; }
 .social-links span { color: inherit; font-size: 11px; }
+.whatsapp-button { position: fixed; z-index: 80; right: 22px; bottom: 22px; display: inline-flex; align-items: center; gap: 10px; min-height: 50px; padding: 0 18px; color: #fff; background: #187a3d; border: 2px solid rgba(255,255,255,.9); border-radius: 28px; box-shadow: 0 7px 24px rgba(0,0,0,.28); font-size: 13px; font-weight: 600; transition: background .2s, transform .2s, box-shadow .2s; }
+.whatsapp-button:hover, .whatsapp-button:focus-visible { color: #fff; background: #126332; transform: translateY(-2px); box-shadow: 0 9px 28px rgba(0,0,0,.34); }
+.whatsapp-button svg { width: 25px; height: 25px; flex: 0 0 25px; fill: currentColor; }
 
 /* Inner pages */
 .page-hero { position: relative; min-height: 420px; display: flex; align-items: center; padding: 120px 0 70px; color: #fff; background-position: center; background-size: cover; }
@@ -250,6 +253,8 @@ p { margin: 0 0 16px; }
   .field-grid, .project-tags { grid-template-columns: 1fr; }
   .field-wide { grid-column: auto; }
   .form-card { padding: 25px 18px; }
+  .whatsapp-button { right: 14px; bottom: 14px; width: 50px; min-height: 50px; justify-content: center; padding: 0; }
+  .whatsapp-button span { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
