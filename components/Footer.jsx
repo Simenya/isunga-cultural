@@ -1,4 +1,12 @@
 import { site } from "@/data/site";
+import SocialIcon from "@/components/SocialIcon";
+
+const socialPlatforms = [
+  ["tripadvisor", "Tripadvisor"],
+  ["instagram", "Instagram"],
+  ["facebook", "Facebook"],
+  ["tiktok", "TikTok"]
+];
 
 export default function Footer() {
   return (
@@ -23,9 +31,12 @@ export default function Footer() {
           <h3>Follow Us</h3>
           <p>Keep posted</p>
           <div className="social-links">
-            <a href={site.socials.facebook} target="_blank" rel="noreferrer" aria-label="Facebook">f</a>
-            <a href={site.socials.instagram} target="_blank" rel="noreferrer" aria-label="Instagram">◎</a>
-            <a href={site.socials.tripadvisor} target="_blank" rel="noreferrer" aria-label="Tripadvisor">◉</a>
+            {socialPlatforms.map(([platform, label]) => (
+              <a href={site.socials[platform]} target="_blank" rel="noopener noreferrer" aria-label={`Visit Isunga on ${label}`} key={platform}>
+                <SocialIcon platform={platform} />
+                <span>{label}</span>
+              </a>
+            ))}
           </div>
         </div>
       </div>

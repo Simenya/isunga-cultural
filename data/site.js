@@ -13,13 +13,26 @@ export const site = {
   address: "Kibale National Park Headquarters, Isunga, Uganda",
   socials: {
     facebook: "https://www.facebook.com/isungacommunitytours/",
-    instagram: "https://www.instagram.com/isungacommunity",
+    instagram: "https://www.instagram.com/isungacommunity/",
+    tiktok: "https://www.tiktok.com/@isungatours",
     tripadvisor:
       "https://www.tripadvisor.com/Attraction_Review-g608446-d18542503-Reviews-Isunga_Cultural_Community_Tours-Fort_Portal_Western_Region.html"
   }
 };
 
 const cardDetails = {
+  "one-day-boda-tour": {
+    cardTitle: "1-Day Community Boda Tour",
+    image: publicAsset("/images/isunga-boda.jpg"),
+    summary: "Ride through Kibale, crater-lake country and Isunga community life in one full day.",
+    categories: ["popular", "adventure", "cultural", "nature"]
+  },
+  "three-day-kibale-fort-portal": {
+    cardTitle: "3-Day Kibale & Fort Portal Tour",
+    image: publicAsset("/images/slide-2.jpg"),
+    summary: "Three days of wetlands, culture, crater lakes, coffee, vanilla and historic caves.",
+    categories: ["popular", "adventure", "cultural", "nature"]
+  },
   "tea-tour": {
     cardTitle: "Tea Plantation Tours",
     image: publicAsset("/images/isunga-tea-exprience.jpg"),
@@ -95,6 +108,8 @@ const cardDetails = {
 };
 
 const experienceOrder = [
+  "one-day-boda-tour",
+  "three-day-kibale-fort-portal",
   "tea-tour",
   "cultural-dance",
   "crater-lakes",

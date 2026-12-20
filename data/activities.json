@@ -359,6 +359,62 @@
           "content": "<ul><li><strong>Do I get to taste the tea?</strong> Yes — the experience includes a tasting of freshly brewed tea varieties.</li><li><strong>How long is the tour?</strong> Around 4 hours, including walking and tasting sessions.</li><li><strong>Is the tour suitable for children?</strong> Yes — it’s a family-friendly activity suitable for all ages.</li><li><strong>What should I bring?</strong> Comfortable walking shoes, a hat, sunscreen, and a reusable water bottle.</li><li><strong>Can I buy tea to take home?</strong> Yes — locally processed tea is available for purchase directly from the farmers or cooperative.</li></ul>"
         }
       ]
+    },
+    {
+      "id": "one-day-boda-tour",
+      "title": "1-Day Isunga Community Boda Boda Tour",
+      "price": "Price on request",
+      "location": "Kibale National Park, crater lakes and Isunga community, western Uganda",
+      "included": "Pick-up and drop-off, professional guide, lunch and entrance fees",
+      "duration": "1 full day",
+      "sections": [
+        {
+          "title": "Tour Overview",
+          "content": "<p>Set out from your lodge with professional local guides for a full-day boda boda journey through Kibale Forest National Park, the crater-lake landscape and the communities around Isunga. Along the way, look out for monkeys, birds and other forest wildlife before stopping at crater lakes and panoramic viewpoints.</p><p>The day combines scenery, local food and hands-on cultural encounters, with your guide and rider accompanying you throughout.</p>"
+        },
+        {
+          "title": "One-Day Itinerary",
+          "content": "<ol><li><strong>Kibale Forest drive:</strong> Travel by boda boda through Kibale Forest National Park, with opportunities to spot monkeys, birds, plants and, when fortunate, larger wildlife crossing the forest route.</li><li><strong>Crater lakes and Top of the World:</strong> Continue through the crater-lake area, including Nyabikere, Nyinabulitwa, Nyamirima and Nkuruba, with scenic stops and views from the Top of the World viewpoint.</li><li><strong>Lake Nkuruba wildlife:</strong> Pause around Lake Nkuruba to look for vervet monkeys, black-and-white colobus monkeys, birds and other wildlife.</li><li><strong>Local food experience:</strong> Visit a community home and help prepare a traditional lunch featuring foods such as matoke, millet bread, beans, groundnuts, mushrooms and roasted meat.</li><li><strong>Community crafts:</strong> After lunch, take part in local craft activities such as basket weaving and wood carving.</li><li><strong>Return to the lodge:</strong> Ride back to Bweza Lodge in the evening for dinner and your overnight stay.</li></ol>"
+        },
+        {
+          "title": "Optional Add-ons",
+          "content": "<p>If time allows, the day can also include:</p><ul><li>A vanilla experience</li><li>Home-made coffee processing</li><li>Traditional music and dance</li></ul>"
+        },
+        {
+          "title": "Included and Not Included",
+          "content": "<h3>Included</h3><ul><li>Pick-up and drop-off</li><li>Professional guide</li><li>Lunch</li><li>Entrance fees</li></ul><h3>Not included</h3><ul><li>Tips and donations</li><li>Crafts and gifts</li><li>Travel insurance</li><li>Alcoholic drinks</li></ul>"
+        },
+        {
+          "title": "What to Bring",
+          "content": "<ul><li>Drinking water</li><li>Sunscreen</li><li>Insect repellent</li><li>Rain jacket</li><li>Comfortable, practical shoes</li><li>Camera and binoculars</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "three-day-kibale-fort-portal",
+      "title": "3-Day Kibale National Park and Fort Portal Tour",
+      "price": "Price on request",
+      "location": "Kibale National Park and Fort Portal, western Uganda",
+      "included": "Detailed inclusions and accommodation options confirmed when booking",
+      "duration": "3 days",
+      "sections": [
+        {
+          "title": "Tour Overview",
+          "content": "<p>Experience western Uganda on a three-day journey around Kibale National Park and Fort Portal. The programme brings together wetlands and forest wildlife, local culture, scenic crater lakes, community-hosted coffee and vanilla experiences, and historic attractions.</p>"
+        },
+        {
+          "title": "Day 1 — Bigodi, Banana Experience and Cultural Dance",
+          "content": "<p>Meet your Isunga Cultural Community Tours guide and travel through Kibale Forest to the Bigodi community area. The forest is home to 13 primate species, more than 370 bird species, rich vegetation, butterflies and mammals.</p><p>Begin with a guided Bigodi Swamp Walk through community-managed wetlands, learning about biodiversity, medicinal plants and local conservation. Continue to the Banana Man experience to discover the place of bananas in Ugandan culture and learn how banana juice, beer and gin are traditionally produced. In the evening, enjoy cultural dances performed by local community groups, with songs and stories about culture, conservation and living alongside wildlife.</p><h3>Highlights</h3><ul><li>Bigodi Swamp Walk</li><li>Primates, birds and wetland biodiversity</li><li>Banana experience</li><li>Traditional cultural dance</li></ul>"
+        },
+        {
+          "title": "Day 2 — Top of the World, Coffee and Vanilla",
+          "content": "<p>After breakfast, hike through the crater-lake region to the Top of the World viewpoint. The route offers panoramic views over Nyabikere, Nyinabulitwa and Nyamirima crater lakes, rolling hills, tea plantations and surrounding villages.</p><p>Visit a local home for a hands-on coffee experience, following the traditional process from drying and roasting to grinding and tasting freshly prepared organic coffee. Later, join a vanilla tour to learn how vanilla is grown, hand-pollinated, harvested and processed.</p><h3>Highlights</h3><ul><li>Top of the World hike and panoramic views</li><li>Crater lakes</li><li>Community coffee experience</li><li>Vanilla experience</li></ul>"
+        },
+        {
+          "title": "Day 3 — Amabere Caves and Fort Portal",
+          "content": "<p>After breakfast, visit Amabere Ga’Nyinamwiru caves and Nyakasura waterfalls, a landscape shaped by geology and local legends connected to the ancient Bachwezi dynasty. Walk around the caves, waterfalls and surrounding vegetation while learning about the area’s cultural history and rock formations.</p><p>Continue with a hike on Kyeganywa Hill for views of Kigere, Wabikere and Saaka crater lakes, Fort Portal town and the Rwenzori mountain range. Depending on your interests and available time, optional stops may include local markets, the Tooro Kingdom palace, farms or botanical gardens.</p><h3>Highlights</h3><ul><li>Historic caves and local legends</li><li>Nyakasura waterfalls</li><li>Crater lakes and panoramic views</li><li>Optional Fort Portal activities</li></ul>"
+        }
+      ]
     }
   ]
 }

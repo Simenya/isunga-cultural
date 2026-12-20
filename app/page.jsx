@@ -14,7 +14,7 @@ const structuredData = {
   telephone: site.phone,
   email: site.email,
   address: { "@type": "PostalAddress", streetAddress: "Kibale National Park Headquarters, Isunga", addressRegion: "Western Region", addressCountry: "UG" },
-  sameAs: [site.socials.facebook, site.socials.instagram, site.socials.tripadvisor],
+  sameAs: [site.socials.facebook, site.socials.instagram, site.socials.tripadvisor, site.socials.tiktok],
   makesOffer: experiences.map((experience) => ({ "@type": "Offer", itemOffered: { "@type": "TouristTrip", name: experience.title, url: `${site.url}/experiences/${experience.id}` } }))
 };
 

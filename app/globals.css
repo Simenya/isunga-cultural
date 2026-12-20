@@ -87,7 +87,8 @@ p { margin: 0 0 16px; }
 .modal-section > button:hover { background: #e5e5e5; }
 .modal-section > button span { font-size: 20px; font-weight: 700; }
 .modal-section-body { padding: 17px 18px 6px; color: #555; background: #fff; border: 1px solid #eee; border-top: 0; font-size: 13px; }
-.modal-section-body ul { padding-left: 20px; }
+.modal-section-body ul, .modal-section-body ol, .rich-text ul, .rich-text ol { padding-left: 22px; }
+.modal-section-body li, .rich-text li { margin-bottom: 7px; }
 
 /* Purpose */
 .purpose-banner { position: relative; min-height: 280px; display: flex; align-items: center; color: #fff; background-position: center; background-size: cover; background-repeat: no-repeat; }
@@ -123,8 +124,11 @@ p { margin: 0 0 16px; }
 .newsletter { display: flex; margin-top: 20px; }
 .newsletter input { flex: 1; min-width: 0; height: 38px; padding: 0 13px; color: #ddd; background: #191a20; border: 0; }
 .newsletter button { width: 40px; color: #111; background: var(--green); border: 0; cursor: pointer; }
-.social-links { display: flex; gap: 18px; }
-.social-links a { color: var(--green-dark); font-weight: 600; }
+.social-links { display: grid; gap: 10px; }
+.social-links a { display: flex; align-items: center; gap: 10px; min-height: 42px; padding: 7px 10px; color: #fff; border: 1px solid rgba(255,255,255,.13); border-radius: 6px; font-weight: 500; transition: color .2s ease, border-color .2s ease, background .2s ease; }
+.social-links a:hover, .social-links a:focus-visible { color: var(--green); background: rgba(255,255,255,.06); border-color: var(--green-dark); }
+.social-links svg { flex: 0 0 24px; width: 24px; height: 24px; fill: currentColor; }
+.social-links span { color: inherit; font-size: 11px; }
 
 /* Inner pages */
 .page-hero { position: relative; min-height: 420px; display: flex; align-items: center; padding: 120px 0 70px; color: #fff; background-position: center; background-size: cover; }
