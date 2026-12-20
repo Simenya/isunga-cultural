@@ -19,6 +19,8 @@ export default function ExperienceGrid({ experiences }) {
   const closeRef = useRef(null);
 
   const visible = experiences.filter((experience) => filter === "all" || experience.categories.includes(filter));
+  const overview = selected?.sections[0];
+  const detailSections = selected?.sections.slice(1) || [];
 
   useEffect(() => {
     if (!selected) return undefined;
@@ -63,14 +65,17 @@ export default function ExperienceGrid({ experiences }) {
             <button ref={closeRef} className="modal-close" type="button" onClick={() => setSelected(null)} aria-label="Close experience details">×</button>
             <h2 id="modal-title">{selected.title}</h2>
             <p className="modal-price">{selected.price}</p>
-            <div className="modal-key-info">
-              <p><span aria-hidden="true">●</span><strong>Location:</strong> {selected.location}</p>
-              <p><span aria-hidden="true">✓</span><strong>Included:</strong> {selected.included}</p>
-              <p><span aria-hidden="true">◉</span><strong>Duration:</strong> {selected.duration}</p>
-              <Link href={`/book?experience=${selected.id}`} onClick={() => setSelected(null)}><strong>Make Reservation</strong> (Click)</Link>
+            <div className="modal-overview">
+              <h3>Tour Overview</h3>
+              {overview && <div className="modal-overview-copy" dangerouslySetInnerHTML={{ __html: overview.content }} />}
+              <div className="modal-overview-meta">
+                <p><strong>Location</strong><span>{selected.location}</span></p>
+                <p><strong>Duration</strong><span>{selected.duration}</span></p>
+              </div>
+              <Link className="modal-reservation" href={`/book?experience=${selected.id}`} onClick={() => setSelected(null)}>Make Reservation</Link>
             </div>
             <div className="modal-sections">
-              {selected.sections.map((section, index) => {
+              {detailSections.map((section, index) => {
                 const isOpen = expanded === index;
                 return (
                   <div className="modal-section" key={section.title}>
